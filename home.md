@@ -1,7 +1,7 @@
 | integrantes  | correo  | Rol |
 | ------------- | ------------- |--------------|
-| Michael sierra   | msierram3@ucentral.edu.co  | desarrollador |
-| Jonathan duarte   | jduartes1@ucentral.edu.co |desarrollador |
-|  giovanny brice¤o | vinni9@gmail.com|assesor |
+| Michael Sierra   | msierram3@ucentral.edu.co  |Desarrollador |
+| Jonathan Duarte   | jduartes1@ucentral.edu.co |Desarrollador |
+| Giovanny Brice¤o | vinni9@gmail.com|Asesor |
 
-proyecto ingeniería de software  
+Proyecto Ingeniería de Software  
