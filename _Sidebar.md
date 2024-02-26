@@ -4,6 +4,6 @@
 
 * [Modeolo conceptual](https://github.com/jonathanda08/ingenieria_sofware/wiki/Modelo-conceptual)
 ***
-Analisis
+**Análisis**
 
-*[Requerimientos ](https://github.com/jonathanda08/ingenieria_sofware/wiki/Requerimientos)
+* [Requerimientos ](https://github.com/jonathanda08/ingenieria_sofware/wiki/Requerimientos)
