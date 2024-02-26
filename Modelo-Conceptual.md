@@ -3,3 +3,6 @@ Diagrama UML N°1
 
 
 Diagrama UML N°2
+![UML](https://github.com/jonathanda08/ingenieria_sofware/assets/140553775/083ceb2a-0c08-446c-94f5-a4f7664c1cd2)
+
+
