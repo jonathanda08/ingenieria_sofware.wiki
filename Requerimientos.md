@@ -1,6 +1,6 @@
 | Requerimiento | descripción| Usuario Funcional|  ROL|
 | :---         |     :---:      |          :---:   |   ---:|       
-| RQ01  | Debe permitir al docente crear una actividad con cierta puntuacion no mayor a lo requerido por corte, cambiar el valor y automáticamente la sumatoria de actividades del corte varia por cada actividad para la definitiva del corte . | Jonathan  | Docente |
+| RQ01  | Debe permitir al docente crear una actividad con cierta puntuacion no mayor a lo requerido por corte, las calificaciones varian por cada actividad cambiar el valor y automáticamente la sumatoria de las actividades dara la calificacion definitiva del corte  . | Jonathan  | Docente |
 | RQ02 | El sistema debe permitir al docente buscar un estudiante ingresando el código, nombre y correo. | Jonathan  | Docente |
 | RQ03  | Debe permitirle docente buscar uan actividad del corte, se puede buscar por nombre   | Jonathan  |Docente |
 | RQ04  | El sistema debe permitir al docente modificar una calificación cuantas veces quiera mientras que esté dentro de las fechas del corte. | Jonathan  |Docente |
