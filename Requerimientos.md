@@ -1,4 +1,4 @@
-| Requerimiento | descripción| ROL | Usuario Funcional|
+| Requerimiento | descripción| Usuario Funcional|  ROL|
 | :---         |     :---:      |          :---:   |   ---:|       
 | RQ01  | El sistema debe permitir al docente crear una actividad con cierta puntuacion no mayor a lo requerido por corte, cambiar el valor y automáticamente la sumatoria de actividades del corte varia por cada actividad para la definitiva del corte . | Jonathan  | Docente |
 | RQ02 | El sistema debe permitir al docente buscar un estudiante ingresando el código, nombre y correo. | Jonathan  | Docente |
