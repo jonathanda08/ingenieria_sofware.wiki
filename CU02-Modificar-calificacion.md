@@ -16,6 +16,6 @@ Flujo
 | autor | sistema |
 |:---   |:---     |
 |       |1. El docente inicia sesión en el sistema y Acceso a la Gestión de Calificaciones|
-|       |2. accede a la asignatura a la sección de gestión de calificaciones ySelecciona la Actividad a modificar |
+|       |2. accede a la asignatura a la sección de gestión de calificaciones y Selecciona la  calificacion de la Actividad a modificar |
 |       |3. Comprueba las fechas del corte académico para asegurarse de que se encuentra dentro del periodo permitido para realizar modificaciones.|
 |       |4. Realiza los ajustes necesarios en la calificación del estudiante| 
