@@ -2,7 +2,7 @@
 |:--- |:---   |
 |Autor | | 
 |Nombre | Visualizar Actividades y Calificaciones |
-|Descripción | El estudiante podra visualisar el numero de actividad por corte y su calificacion puesta por el dosente en su  |
+|Descripción | El estudiante podra visualisar el numero de actividad por corte y su calificacion puesta por el dosente  |
 |Datos de salida |Nuemro de actividad, Nombe de actividad, valor de calificacion |
 |Actor | Usuario estudiante |
 |Base de requerimiento | RQ05|
