@@ -16,7 +16,7 @@ Flujo
 
 | autor | sistema |
 |:---   |:---     |
-|       |  1. El estudiante selecciona la opción para ver sus calificaciones.|
+| 1. El estudiante selecciona la opción para ver sus calificaciones.    |  |
 |       | 2. El sistema muestra una lista de todas las actividades del estudiante, incluyendo el valor de cada actividad y la calificación obtenida.|
-|       |3. El estudiante selecciona un corte específico para ver las actividades correspondientes.|
+| 3. El estudiante selecciona un corte específico para ver las actividades correspondientes. ||
 |       |4. El sistema muestra el total de actividades, su valor y la calificación del estudiante para ese corte específico.|
