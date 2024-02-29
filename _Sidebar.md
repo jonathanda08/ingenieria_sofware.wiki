@@ -7,3 +7,5 @@
 **Análisis**
 
 * [Requerimientos ](https://github.com/jonathanda08/ingenieria_sofware/wiki/Requerimientos)
+
+* [Casos de Uso](https://github.com/jonathanda08/ingenieria_sofware/wiki/Casos-de-Uso)
