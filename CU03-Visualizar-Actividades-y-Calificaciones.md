@@ -1,10 +1,10 @@
 |campo | Información|
 |:--- |:---   |
 |Autor | Jonathan Duarte | 
-|Nombre | Visualizar Actividades y Calificaciones |
-|Descripción | El estudiante podra visualisar el numero de actividad por corte y su calificacion puesta por el dosente  |
+|Nombre | Visualizar Calificaciones de las actividades  |
+|Descripción | El estudiante podra visualisar las actividades por corte y su calificacion puesta por el docente  |
 |Datos de entrada |   N/A        |
-|Datos de salida |Nuemro de actividad, Nombe de actividad, valor de calificacion |
+|Datos de salida |identificacion del estudiante,correo, Nombe de actividad, valor de calificacion |
 |Actor | Usuario estudiante |
 |Base de requerimiento | RQ05|
 |Condiciones previas | existencia de la actividad |
