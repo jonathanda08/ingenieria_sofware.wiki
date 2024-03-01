@@ -21,4 +21,4 @@ Flujo
 | |4. Almacenar el corte al cual se agrego la actividad |
 | 5.Ingresa un nombre descriptivo para la actividad | |
 | 6.Establece un valor numérico para la actividad, siendo mínimo 1 punto y máximo el valor del corte      | |
-|       | 7.Confirma y guarda la nueva actividad  |
+| | 7.Confirma y guarda la nueva actividad  |
