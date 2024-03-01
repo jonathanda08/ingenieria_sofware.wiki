@@ -1,6 +1,6 @@
 |campo | Información|
 |:--- |:---   |
-|Autor | | 
+|Autor | Jonathan Duarte | 
 |Nombre | Visualizar Actividades y Calificaciones |
 |Descripción | El estudiante podra visualisar el numero de actividad por corte y su calificacion puesta por el dosente  |
 |Datos de entrada |   N/A        |
