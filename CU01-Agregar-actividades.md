@@ -1,8 +1,8 @@
 |campo | Información|
 |:--- |:---   |
 |Autor | Jonathan Duarte y Michael Sierra | 
-|Nombre | Agregar Actividades |
-|Descripción | El docente puede crear actividades para cada corte con un nombre y valor. El valor de la actividad debe ser mínimo 1 punto y máximo el valor del corte|
+|Nombre | Registro de Login |
+|Descripción | El docente y estudiante debe registrarse |
 |Datos de salida |Numero de actividad, Nombre de actividad, Valor de calificación, Corte asociado |
 |Actor | Usuario |
 |Base de requerimiento | RQ01|
