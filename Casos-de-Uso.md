@@ -2,7 +2,7 @@
 | :---         |     :---     | :---|
 |[CU01](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU01-Agregar-actividades) | Registro e Ingreso al Sistema  | Media |
 | [CU02](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU02-Modificaci%C3%B3n-de-Calificaciones-por-Docente) | Modificacin de  Calificaciones por docente    | alta.  |
-|[CU03](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU03-Visualizar-Actividades-y-Calificaciones)  | Visualizar Calificaciones de las actividades   | baja. |
+|[CU03](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU03-Visualizar-Calificaciones-de-las-actividades)  | Visualizar Calificaciones de las actividades   | baja. |
 |[CU04](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU04-B%C3%BAsqueda-de-Estudiante-por-el-Docente) |  Búsqueda de Estudiante por el Docente          |  baja  |  
 |[CU05 ](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU05-Crear-Actividad) | Crear Actividad |  baja  | 
 |[CU06](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU06-C%C3%A1lculo-de-Calificaci%C3%B3n-Definitiva)|Cálculo de Calificación Definitiva|alta |
