@@ -15,5 +15,5 @@ Flujo
 
 | autor | sistema |
 |:---   |:---     |
-|       |. El sistema calcula la calificación definitiva utilizando la fórmula: corte1 * 0.30 + corte2 * 0.30 + corte3 * 0.40.|
+|       |1. El sistema calcula la calificación definitiva utilizando la fórmula para la definitiva de los tres cotes : corte1 * 0.30 + corte2 * 0.30 + corte3 * 0.40, y por cada corte es la suma de cada nota* la cantidade de porcentaje que el docente haya protuesto dividido en 100 |
 ||2. El sistema registra la calificación definitiva en la base de datos.|
