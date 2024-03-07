@@ -7,4 +7,4 @@
 |[CU05 ](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU05-Crear-Actividad) | Crear Actividad |  baja  | 
 |[CU06](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU06-C%C3%A1lculo-de-Calificaci%C3%B3n-Definitiva)|Cálculo de Calificación Definitiva|alta |
 |[CU07](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU07-Programar-Fecha-de-Corte)|Programar Fecha de Corte| media |
-
+|[CU08](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU08--Visualizar-Estad%C3%ADsticas-del-Estudiante)|Visualizar Estadísticas del Estudiante|baja|
