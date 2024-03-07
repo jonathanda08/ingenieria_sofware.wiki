@@ -25,4 +25,6 @@ Flujo
 
 Excepciones
 -----------------------------------------------------------------------------------------------------------------------------------------
+|Excepciones||
+|:---|:---|
 ||Si el sistema no puede guardar la fecha del corte, se muestra un mensaje de error y se solicita al docente que intente nuevamente.|
