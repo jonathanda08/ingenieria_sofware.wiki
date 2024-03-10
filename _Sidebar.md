@@ -2,7 +2,7 @@
 
 * [Enunciado del proyecto](https://github.com/jonathanda08/ingenieria_sofware/wiki/Enunciado-del-Proyecto)
 
-* [Modeolo conceptual](https://github.com/jonathanda08/ingenieria_sofware/wiki/Modelo-conceptual)
+* [Modelo conceptual](https://github.com/jonathanda08/ingenieria_sofware/wiki/Modelo-conceptual)
 ***
 **Análisis**
 
