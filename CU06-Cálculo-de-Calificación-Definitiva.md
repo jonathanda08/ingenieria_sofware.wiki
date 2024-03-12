@@ -1,6 +1,6 @@
 |campo | Información|
 |:--- |:---   |
-|Autor | | 
+|Autor |jonathan  | 
 |Nombre | Cálculo de Calificación Definitiva  |
 |Descripción |  El sistema debe calcular la definitiva por corte y la definitiva de los 3 cortes  .|
 |Datos de salida |nota definitiva por corte y definitiva total de los 3 cortes   |
