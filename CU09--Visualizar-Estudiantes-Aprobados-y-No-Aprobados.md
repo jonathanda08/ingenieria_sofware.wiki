@@ -1,6 +1,6 @@
 |campo | Información|
 |:--- |:---   |
-|Autor |  | 
+|Autor | Jonathan | 
 |Nombre |  Visualizar Estudiantes Aprobados y No Aprobados |
 |Descripción | Debe permitir al docente visualizar el número total de estudiantes que aprobaron y los que no aprobaron la asignatura  |
 |Datos de salida | nota definitiva por cada corte de cada estudiante y si aprobo o no aprobo |
