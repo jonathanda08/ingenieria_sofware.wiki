@@ -20,6 +20,6 @@ Flujo
 ||El sistema muestra al docente el número total de estudiantes que aprobaron y los que no aprobaron la asignatura.|
 Excepciones
 -----------------------------------------------------------------------------------------------------------------------------------------
-|Excepciones||
+|Excepciones| |
 |:---|:---|
 ||Si el sistema no puede recopilar los datos de los estudiantes, se muestra un mensaje de error y se solicita al docente que intente nuevamente.|
