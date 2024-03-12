@@ -1,6 +1,6 @@
 |campo | Información|
 |:--- |:---   |
-|Autor |  | 
+|Autor | Jonathan | 
 |Nombre | Programar Fecha de Corte |
 |Descripción | el docente debe predeterminar una fechas de corte para subir las notas de cada estudiante|
 |Datos de salida | fecha limited de modificacion de notas  |
