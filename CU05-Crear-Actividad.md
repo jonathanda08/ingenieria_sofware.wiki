@@ -1,6 +1,6 @@
 |campo | Información|
 |:--- |:---   |
-|Autor | | 
+|Autor | Jonathan | 
 |Nombre | Crear Actividad |
 |Descripción | El docente puede crear una actividad con su respectivo porcentaje de nota, de igual generar la calificación de esta misma  |
 |Datos de salida | Nombre de la actividad, Porcentaje de nota, Calificación |
