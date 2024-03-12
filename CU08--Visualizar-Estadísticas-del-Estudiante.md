@@ -1,6 +1,6 @@
 |campo | Información|
 |:--- |:---   |
-|Autor |  | 
+|Autor | Jonathan | 
 |Nombre | Visualizar Estadísticas del Estudiante |
 |Descripción | el estudiante podra revisar las estadisticas de cada corte y ver cualte le falta para aporabar la materia  |
 |Datos de salida | nota definitiva si es de primer corte y / o segundo corte y cuanto le falta para aprobar con el tercercorte |
