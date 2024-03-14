@@ -13,5 +13,5 @@
 | RQ11|La aplicación debe permitir al docente visualizar el número total de estudiantes que aprobaron y los que no aprobaron la asignatura.| Desarrollador  | Docente |
 |RQ12|El sistema debe permitir al estudiante ver sus estadísticas.| Desarrollador| estudiante | 
 |RQ13|Cada corte debe tener una fecha programada. |Desarrollador | sistema |
-|RQ14| El sistema debe permitir al profesor crear cada corte |Desarrollador | Profesor|
+|RQ14| El sistema debe permitir al profesor crear cada corte |Desarrollador | Docente |
 
