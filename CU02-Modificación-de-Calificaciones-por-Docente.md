@@ -5,7 +5,7 @@
 |Descripción |  El docente puede modificar una calificación cuantas veces quiera, siempre y cuando esté dentro de las fechas del corte.|
 |Datos de salida |modificación de nota, nota final  |
 |Actor | Usuario docente|
-|Base de requerimiento | RQ08 |
+|Base de requerimiento | RQ09 |
 |Condiciones previas | existencia de la nota y del estudiante  |
 |Postcondiciones | Que se encuentre dentro de las fechas estigmatizadas|
 |Bosquejo | N/A|
