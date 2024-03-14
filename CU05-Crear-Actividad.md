@@ -5,7 +5,7 @@
 |Descripción | El docente puede crear una actividad con su respectivo porcentaje de nota, de igual generar la calificación de esta misma  |
 |Datos de salida | Nombre de la actividad, Porcentaje de nota, Calificación |
 |Actor | Usuario |
-|Base de requerimiento | RQ02 |
+|Base de requerimiento | RQ03 |
 |Condiciones previas | Existencia de la Actividad |
 |Postcondiciones | |
 |Bosquejo | N/A|
