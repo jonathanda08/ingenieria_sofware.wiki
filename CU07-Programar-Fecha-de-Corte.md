@@ -5,7 +5,7 @@
 |Descripción | el docente debe predeterminar una fechas de corte para subir las notas de cada estudiante|
 |Datos de salida | fecha limited de modificacion de notas  |
 |Actor | Usuario |
-|Base de requerimiento | RQ13|
+|Base de requerimiento | RQ14| 
 |Precondiciones | N/A|
 |Postcondiciones | La fecha del corte ha sido programada y guardada en el sistema. |
 |Mockup| N/A|
