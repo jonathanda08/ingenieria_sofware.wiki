@@ -5,7 +5,7 @@
 |Descripción | el estudiante podra revisar las estadisticas de cada corte y ver cualte le falta para aporabar la materia  |
 |Datos de salida | nota definitiva si es de primer corte y / o segundo corte y cuanto le falta para aprobar con el tercercorte |
 |Actor | Usuario |
-|Base de requerimiento | RQ12|
+|Base de requerimiento | RQ13 |
 |Precondiciones | El estudiante debe estar autenticado en el sistema, y El estudiante debe tener actividades y calificaciones registradas.|
 |Postcondiciones | El estudiante ha visualizado sus estadísticas. |
 |Mockup| N/A|
