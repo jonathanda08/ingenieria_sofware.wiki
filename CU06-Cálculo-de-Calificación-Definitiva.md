@@ -5,7 +5,7 @@
 |Descripción |  El sistema debe calcular la definitiva por corte y la definitiva de los 3 cortes  .|
 |Datos de salida |nota definitiva por corte y definitiva total de los 3 cortes   |
 |Actor | sistema |
-|Base de requerimiento | RQ08 |
+|Base de requerimiento | RQ09 |
 |Condiciones previas | existencia de las notas del estudiante   |
 |Postcondiciones |Que las calificaciones hayan sido ingresadas al sistema |
 |Bosquejo | N/A|
