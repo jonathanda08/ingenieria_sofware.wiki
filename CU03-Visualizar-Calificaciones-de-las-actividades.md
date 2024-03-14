@@ -6,7 +6,7 @@
 |Datos de entrada |   N/A        |
 |Datos de salida |identificacion del estudiante,correo, Nombe de actividad, valor de calificacion |
 |Actor | Usuario estudiante |
-|Base de requerimiento | RQ05|
+|Base de requerimiento | RQ06 |
 |Condiciones previas | existencia de la actividad |
 |Postcondiciones |  El estudiante  visualiza sus calificaciones pero puede modificar ninguna nota.|
 |mockup | N/A|
