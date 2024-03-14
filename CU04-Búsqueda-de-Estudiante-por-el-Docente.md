@@ -5,7 +5,7 @@
 |Descripción | El docente puede buscar a un estudiante para visualisar sus notas, por su identificacion, nombre y asignatura |
 |Datos de salida |nombre del estudiante, identificacion y califificaciones |
 |Actor | Usuario docente |
-|Base de requerimiento | RQ02 |
+|Base de requerimiento | RQ03 |
 |Condiciones previas | existencia del estudiante |
 |Postcondiciones | El docente ha buscado un estudiante utilizando el código, nombre o correo.|
 |Bosquejo | N/A|
