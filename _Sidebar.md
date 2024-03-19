@@ -12,7 +12,7 @@
 ***
 **Diseño**
 
-*[Diagramas de caso de usos]
-*[Diagrama de clase] 
-*[Ddiagrama de secuencia ]
-*[Diagrama entidad relacion]
+*[Diagramas de caso de usos](https://github.com/jonathanda08/ingenieria_sofware/wiki/Diagramas-de-caso-de-usos)
+*[Diagrama de clase]( )
+*[Ddiagrama de secuencia ]()
+*[Diagrama entidad relacion]()
