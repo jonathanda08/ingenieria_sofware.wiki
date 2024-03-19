@@ -1,7 +1,7 @@
 |campo | Información|
 |:--- |:---   |
 |Autor | | 
-|Nombre | Modificación de Calificaciones por Docente  |
+|Nombre | Modificar Calificaciones por Docente  |
 |Descripción |  El docente puede modificar una calificación cuantas veces quiera, siempre y cuando esté dentro de las fechas del corte.|
 |Datos de salida |modificación de nota, nota final  |
 |Actor | Usuario docente|
