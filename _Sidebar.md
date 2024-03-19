@@ -9,8 +9,9 @@
 * [Requerimientos ](https://github.com/jonathanda08/ingenieria_sofware/wiki/Requerimientos)
 
 * [Casos de Uso](https://github.com/jonathanda08/ingenieria_sofware/wiki/Casos-de-Uso)
-
+***
 **Diseño**
+
 *[Diagramas de caso de usos]
 *[Diagrama de clase] 
 *[Ddiagrama de secuencia ]
