@@ -16,6 +16,6 @@
 
 *[Diagrama de clase]( )
 
-*[Ddiagrama de secuencia ]()
+*[Diagrama de secuencia ]()
 
 *[Diagrama entidad relacion]()
