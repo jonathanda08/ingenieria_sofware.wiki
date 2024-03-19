@@ -14,8 +14,8 @@
 
 *[Diagramas de caso de usos](https://github.com/jonathanda08/ingenieria_sofware/wiki/Diagramas-de-caso-de-usos)
 
-*[Diagrama de clase](https://github.com/jonathanda08/ingenieria_sofware/wiki/Diagrama-de-secuencia)
+*[Diagrama de clase]()
 
-*[Diagrama de secuencia ]()
+*[Diagrama de secuencia ](https://github.com/jonathanda08/ingenieria_sofware/wiki/Diagrama-de-secuencia)
 
 *[Diagrama entidad relacion]()
