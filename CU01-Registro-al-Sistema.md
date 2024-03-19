@@ -1,8 +1,8 @@
 |campo | Información|
 |:--- |:---   |
 |Autor | Jonathan Duarte y Michael Sierra | 
-|Nombre | Registro de Login |
-|Descripción | El docente y estudiante debe registrarse en el sistema con sus respectivos correos|
+|Nombre | Registro al Sistema |
+|Descripción | El docente y estudiante debe registrarse en el sistema con sus respectivos correos, codigos, y nombres |
 |Datos de salida | Registro exitoso |
 |Actor | Usuario |
 |Base de requerimiento | RQ01|
