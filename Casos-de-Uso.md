@@ -9,5 +9,5 @@
 |[CU07](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU07-Programar-Fecha-de-Corte)|Programar Fecha de Corte| media |
 |[CU08](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU08--Visualizar-Estad%C3%ADsticas-del-Estudiante)|Visualizar Estadísticas del Estudiante |baja|
 |[CU09](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU09--Visualizar-Estudiantes-Aprobados-y-No-Aprobados)|visualizar estudiantes aprobados y no aprobados |media |
-[CU10](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU10)| Creación Corte |media |
-
+|[CU10](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU10)| Creación Corte |media |
+|[CU11](https://github.com/jonathanda08/ingenieria_sofware/wiki/CU11-Iniciar-seccion)|Iniciar seccion| alta |
