@@ -20,4 +20,4 @@
 
 * [Diagrama entidad relacion](https://github.com/jonathanda08/ingenieria_sofware/wiki/Diagrama-entidad-relacion)
 
-* [Flujo de tabajo]
+* [Flujo de tabajo](https://github.com/jonathanda08/ingenieria_sofware/wiki/Flujo-de-trabajo)
